@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: rgb(10, 69, 120);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.wrap {
+    width: auto;
+    max-width: 1000px;
+    margin: auto;
+}
+
+header,
+footer {
+    background-color: rgb(3, 26, 94);
+    color: aliceblue;
+}
+
+header a {
+    color: aliceblue;
+}
+
+.topbar,
+footer {
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.brand {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.intro {
+    padding: 48px 0;
+    border-bottom: 2px solid #173d3b;
+}
+
+.intro p {
+    max-width: 620px;
+}
+
+.role,
+.subject {
+    color: #77502e;
+    font-weight: bold;
+    margin: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, serif;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: 25px;
+    margin: 8px 0;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+main a {
+    color: #14544e;
+}
+
+.button {
+    display: inline-block;
+    padding: 8px 16px;
+    color: white;
+    background-color: #173d3b;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:focus-visible {
+    outline: 3px solid #cf802b;
+    outline-offset: 3px;
+}
+
+.skip {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip:focus {
+    left: 8px;
+    background-color: white;
+}
+
+.columns {
+    padding: 12px 0 40px;
+}
+
+article {
+    border-top: 1px solid #b5c1bb;
+    padding: 18px 0;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+.details section {
+    border-top: 1px solid #b5c1bb;
+}
+
+/* Put the résumé details beside the projects when both columns fit. */
+@media (min-width: 700px) {
+
+    .topbar,
+    .columns {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    .topbar {
+        align-items: center;
+    }
+
+    .projects {
+        flex: 2;
+    }
+
+    .details {
+        flex: 1;
+        margin-top: 22px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}
